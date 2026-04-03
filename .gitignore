@@ -1,0 +1,45 @@
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code / Visual Studio
+.vs/
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Publish output
+publish/
+
+# Environment files (optional)
+appsettings.Development.json
+
+# HTTPS dev cert (optional safety)
+*.pfx
+
+# Test results
+TestResults/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Coverage
+coverage/
